@@ -19,18 +19,6 @@ This project demonstrates a complete data analysis workflow in Python — from r
 
 ---
 
-## Project Structure
-
-```
-customer-da-python/
-│
-├── dirty_dataset.csv          # Raw dataset (synthetic)
-├── DA_with_python.ipynb       # Main analysis notebook
-└── README.md
-```
-
----
-
 ## Workflow
 
 ### Step 1 — Library Imports
