@@ -116,8 +116,8 @@ Created visualizations across three themes using `matplotlib.pyplot`:
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/ChimchetamIbeh/<repo-name>.git
-   cd <repo-name>
+   git clone https://github.com/ChimchetamIbeh/Analysis-with-Python.git
+   cd Analysis-with-Python
    ```
 
 2. Install dependencies
